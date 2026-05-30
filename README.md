@@ -5,26 +5,26 @@ An interactive Sales & Customer Behavior Analysis Dashboard built using Power BI
 🚀 Project Overview
 
 Businesses often struggle to identify:
-
 Which product categories generate the highest profit.
 Customer purchasing behavior and spending patterns.
 Most preferred payment methods.
 Monthly profit trends.
 High-value customers contributing to revenue.
 
+
 This dashboard transforms raw sales data into actionable business insights, enabling data-driven decision-making.
 
 🎯 Business Problem
-
 Retail businesses generate large volumes of sales data daily, but extracting meaningful insights is challenging.
 
 This project solves:
-
 Lack of visibility into profitable product categories.
 Difficulty identifying top customers.
 Inefficient tracking of monthly profit trends.
 Limited understanding of customer payment preferences.
 Challenges in making strategic inventory and marketing decisions.
+
+
 🛠 Tech Stack
 Power BI
 SQL
@@ -32,6 +32,8 @@ Excel / CSV
 Data Cleaning & Transformation
 DAX Measures
 Data Visualization
+
+
 📈 Dashboard Features
 KPI Cards
 Total Quantity Sold
@@ -51,6 +53,8 @@ Interactive Filters
 Quarter-wise Analysis
 Dynamic Visual Filtering
 Cross-Visual Interactions
+
+
 📊 Key Insights
 Business Performance
 Generated ₹161K Total Revenue
@@ -80,17 +84,23 @@ Customer-Sales-Analysis/
 ├── Dataset/
 ├── README.md
 └── Dashboard_Screenshot.png
+
+
 ⚡ Skills Demonstrated
 Data Analysis
 Data Cleaning
 Data Transformation
 Exploratory Data Analysis (EDA)
 Business Intelligence
+
+
 SQL
 Joins
 Aggregations
 Window Functions
 Business Queries
+
+
 Power BI
 DAX Calculations
 Data Modeling
@@ -102,7 +112,12 @@ Revenue Analysis
 Customer Segmentation
 Profitability Analysis
 Trend Identification
+
+
 📷 Dashboard Preview
+<img width="1183" height="665" alt="Screenshot 2026-05-30 101018" src="https://github.com/user-attachments/assets/502cb4f8-56cb-44c4-8cea-788fc16e9b5f" />
+
+
 
 🔥 Business Impact
 Improved visibility into sales performance.
